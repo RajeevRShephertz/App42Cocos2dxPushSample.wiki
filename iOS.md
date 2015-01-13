@@ -1,0 +1,1 @@
+Here we will discuss iOS plugin for integrating push with cocos2dx.
