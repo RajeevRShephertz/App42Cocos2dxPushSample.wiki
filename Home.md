@@ -5,4 +5,5 @@ We have been facing a lot of problems while configuring push notification while 
 To make it easy to understand, we have created a [sample project](https://github.com/RajeevRShephertz/App42Cocos2dxPushSample).
 
 [iOS](https://github.com/RajeevRShephertz/App42Cocos2dxPushSample/wiki/iOS).
-[Android](https://github.com/RajeevRShephertz/App42Cocos2dxPushSample/wiki/Android)
+
+[Android](https://github.com/RajeevRShephertz/App42Cocos2dxPushSample/wiki/Android).
