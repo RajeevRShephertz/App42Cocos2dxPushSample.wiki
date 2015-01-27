@@ -106,5 +106,5 @@ So make following changes in your AndroidManifest.xml using this sample's Androi
  <service android:name="app42.push.coco.App42GCMService" >
         </service>
 ```
-4.Replace "com.example.app42sample" with your application package name in AndroidManifest.xml file.
+4.Replace "app42.push.coco.App42GCMService" with your application package name in AndroidManifest.xml file.
 
