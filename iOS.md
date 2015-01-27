@@ -40,7 +40,7 @@ App42PushHelper::setPushCallBack(CC_CALLBACK_1(TestPushNotificationService::didR
 4.Register your device to APNS as follows:
 ```
 App42PushHelper::registerForPush(CC_CALLBACK_1(TestPushNotificationService::deviceDidRegisteredToAPNSWithDeviceToken, this));
-``
+```
 Here we are calling "registerForPush" function of App42PushHelper class. The callback function "deviceDidRegisteredToAPNSWithDeviceToken" will be called by the plug-in once the device is registered successfully to APNS.You will be getting deviceToken in this function.
 The above statement can be called whenever you want to register your device for push, normally in the init method of the working class.
 
