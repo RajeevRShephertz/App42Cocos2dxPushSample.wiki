@@ -10,7 +10,8 @@ Please go through following steps to set up push for iOS with Cocos2dx:
 When you are done above steps, your xcode project navigator should look like:
 <ImageLink>
 
-Using the plug-in:
+__Using the plug-in:__
+
 1.Include App42PushHelper.h to class where you want to use the plugin(In the sample we are using it in
   TestPushNotificationService class) as follows:
 ```
