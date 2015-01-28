@@ -17,6 +17,5 @@ Once you have all above mentioned prerequisites then let's integrate the plugin 
 
 3.Drag and drop App42PushHelper folder from your project folder to xcode project.
 
-When you are done with above steps, your xcode project navigator should look like:
-<ImageLink>
+When you are done with above steps, your xcode project navigator should look like:![ScreenShot](https://github.com/RajeevRShephertz/App42Cocos2dxPushSample/blob/master/Images/Screen%20Shot%202015-01-27%20at%2011.59.26%20am.png)
 
