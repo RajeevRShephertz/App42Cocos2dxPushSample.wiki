@@ -16,7 +16,7 @@ Here are some necessary steps those are required for PushNotification integratio
 --> Add plugin source from PushPlugin/Android folder to your src folder of Android project with same directory structure "app42/push/coco"
 --> Copy .jar files from PushPlugin/Android/libs folder to your libs folder of projAndroid.
 ```
-__9 AndroidManifest.xml file Changes:__ If you are customizing your own Android application.
+9 AndroidManifest.xml file Changes: If you are customizing your own Android application.
 So make following changes in your AndroidManifest.xml using this sample's AndroidManifest.xml file.
 
 1. Add following permission in your AndroidManifest.xml file.
