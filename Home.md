@@ -9,6 +9,7 @@ __Configuring project for push__
 
 1.Copy App42PushHelper folder to the project folder parallel to classes folder.
 2.Let's do some platform dependent settings:
+
 [iOS](https://github.com/RajeevRShephertz/App42Cocos2dxPushSample/wiki/iOS).
 
 [Android](https://github.com/RajeevRShephertz/App42Cocos2dxPushSample/wiki/Android).
