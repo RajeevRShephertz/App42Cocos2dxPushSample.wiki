@@ -8,10 +8,15 @@ Here are some necessary steps those are required for PushNotification integratio
 6. Select your app, select the GCM under Provider section and copy server key under push key section which is generated in Google developer console in above step and submit it.
 7. Make following changes in your Android.mk file.
 ```
-A.  Add "../../App42PushHelper/App42PushHelper.cpp" path in LOCAL_SRC_FILES.
-B.  Add "$(LOCAL_PATH)/../../App42PushHelper" path in LOCAL_C_INCLUDES.
+-->  Add "../../App42PushHelper/App42PushHelper.cpp" path in LOCAL_SRC_FILES.
+-->  Add "$(LOCAL_PATH)/../../App42PushHelper" path in LOCAL_C_INCLUDES.
 ```
-__8 AndroidManifest.xml file Changes:__ If you are customizing your own Android application.
+8. Add Plugin source classes and library files.
+```
+--> Add plugin source from PushPlugin/Android folder to your src folder of Android project with same directory structure "app42/push/coco"
+--> Copy .jar files from PushPlugin/Android/libs folder to your libs folder of projAndroid.
+```
+__9 AndroidManifest.xml file Changes:__ If you are customizing your own Android application.
 So make following changes in your AndroidManifest.xml using this sample's AndroidManifest.xml file.
 
 1. Add following permission in your AndroidManifest.xml file.
