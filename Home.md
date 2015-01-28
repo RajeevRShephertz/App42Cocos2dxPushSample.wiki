@@ -4,7 +4,9 @@ We have been facing a lot of problems while configuring push notification while 
 
 To make it easy to understand, we have created a [sample project](https://github.com/RajeevRShephertz/App42Cocos2dxPushSample).
 Here we will walk you through step-by-step integration process by taking the examples from the sample we created.
+
 __Configuring project for push__
+
 [iOS](https://github.com/RajeevRShephertz/App42Cocos2dxPushSample/wiki/iOS).
 
 [Android](https://github.com/RajeevRShephertz/App42Cocos2dxPushSample/wiki/Android).
