@@ -26,7 +26,7 @@ __Using the plug-in:__
 /**
  * Callback where you will get device token when device is registered successfully
  */
-void TestPushNotificationService::deviceDidRegisteredToAPNSWithDeviceToken(const char* deviceToken)
+void TestPushNotificationService::deviceDidRegisteredWithDeviceToken(const char* deviceToken)
 {
     log("deviceToken = %s",deviceToken);
 }
