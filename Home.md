@@ -45,20 +45,20 @@ void TestPushNotificationService::didReceivePushNotification(const char* pushMsg
 App42PushHelper::setPushCallBack(CC_CALLBACK_1(TestPushNotificationService::didReceivePushNotification, this));
 ```
 
-4.Register your device to APNS as follows:
+4.Register your device to APNS/GCM as follows:
 ```
-App42PushHelper::registerForPush(CC_CALLBACK_1(TestPushNotificationService::deviceDidRegisteredToAPNSWithDeviceToken, this));
+App42PushHelper::registerForPush(CC_CALLBACK_1(TestPushNotificationService::deviceDidRegisteredWithDeviceToken, this));
 ```
-Here we are calling "registerForPush" function of App42PushHelper class. The callback function "deviceDidRegisteredToAPNSWithDeviceToken" will be called by the plug-in once the device is registered successfully to APNS.You will be getting deviceToken in this function.
+Here we are calling "registerForPush" function of App42PushHelper class. The callback function "deviceDidRegisteredWithDeviceToken" will be called by the plug-in once the device is registered successfully to APNS.You will be getting deviceToken in this function.
 The above statement can be called whenever you want to register your device for push, normally in the init method of the working class.
 
 5.Register your device to App42 Cloud:
-When you get device token successfully in the callback "deviceDidRegisteredToAPNSWithDeviceToken", you can register your device to App42 Cloud as follows:
+When you get device token successfully in the callback "deviceDidRegisteredWithDeviceToken", you can register your device to App42 Cloud as follows:
 ```
 /**
  * Callback where you will get device token when device is registered successfully
  */
-void TestPushNotificationService::deviceDidRegisteredToAPNSWithDeviceToken(const char* deviceToken)
+void TestPushNotificationService::deviceDidRegisteredWithDeviceToken(const char* deviceToken)
 {
     registerDeviceToken(deviceToken);
 }
